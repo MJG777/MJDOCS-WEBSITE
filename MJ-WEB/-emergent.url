@@ -1,2 +1,4 @@
-[InternetShortcut]
-URL=https://github.com/MJG777/WEB/tree/main/.emergent
+{
+  "env_image_name": "fastapi_react_mongo_shadcn_base_image_cloud_arm:release-30072025-1"
+}
+
